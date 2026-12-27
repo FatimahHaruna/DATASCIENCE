@@ -22,3 +22,6 @@ for line in lines:
         continue
     count += 1
 print(count)
+
+#How to run the code:
+# In terminal py lines.py <name of the file to check>
