@@ -1,0 +1,1 @@
+This is a smarter way to handle files in Python. It automatically closes the file after the block is executed.

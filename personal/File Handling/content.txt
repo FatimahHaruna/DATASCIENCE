@@ -1,0 +1,24 @@
+File Handling in Python
+File handling in Python means giving your program the ability to work with files on your computer just like how you use Notepad or Word to open, read, and write documents.
+
+Why is this important?
+
+As a data scientist, you'll constantly work with:
+
+CSV files containing datasets
+JSON files from APIs and web services
+Text files for logs and reports
+Saving your analysis results and model output
+Analogy
+
+File handling in Python is like working with a diary:
+
+Open it to read or write (accessing a file)
+
+Read what's there or write new notes (processing data)
+
+Close it when you're done (releasing the file so other programs can use it)
+
+File handling is important in programming and Data Science.
+File handling is important in programming and Data Science.
+File handling is important in programming and Data Science.
